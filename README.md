@@ -1,6 +1,6 @@
 # Company Intelligence - starter template
 
-[![validate](https://github.com/agentmatik/template-intelligence/actions/workflows/validate.yml/badge.svg)](https://github.com/agentmatik/template-intelligence/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](./LICENSE) [![Use this template](https://img.shields.io/badge/GitHub-use%20this%20template-2ea44f)](https://github.com/agentmatik/template-intelligence/generate)
+[![validate](https://github.com/agentmatik/template-brain/actions/workflows/validate.yml/badge.svg)](https://github.com/agentmatik/template-brain/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](./LICENSE) [![Use this template](https://img.shields.io/badge/GitHub-use%20this%20template-2ea44f)](https://github.com/agentmatik/template-brain/generate)
 
 A single-source-of-truth Git repo of plain Markdown that serves three audiences at once:
 

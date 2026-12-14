@@ -4,7 +4,7 @@
 
 # Curation contract - automated SSOT updates from meeting transcripts
 
-This contract governs the **automated curation loop**: what an agent may write to this repo without human approval, and what requires a PR + Slack approval. It is the single source of the sensitivity tiers - the curator agent reads its rules from THIS file, not from its own prompt, so the mechanism can be copied to any `*-intelligence` repo by copying this file and adjusting the lists.
+This contract governs the **automated curation loop**: what an agent may write to this repo without human approval, and what requires a PR + Slack approval. It is the single source of the sensitivity tiers - the curator agent reads its rules from THIS file, not from its own prompt, so the mechanism can be copied to any `*-brain` repo by copying this file and adjusting the lists.
 
 ## Actors
 
